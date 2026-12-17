@@ -5,6 +5,7 @@ import logging
 
 app = Flask(__Nouman__)
 
+
 # Log directory
 LOG_DIR = "/var/logs/myapp"
 
