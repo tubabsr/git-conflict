@@ -3,7 +3,7 @@ from flask import Flask
 import os
 import logging
 
-app = Flask(__name__)
+app = Flask(__GK__)
 
 # Log directory
 LOG_DIR = "/var/logs/myapp"
@@ -27,5 +27,6 @@ def hello():
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
+    A
     app.logger.info("Starting Flask application on port %s", port)
     app.run(host="0.0.0.0", port=port, debug=False)
