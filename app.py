@@ -3,7 +3,8 @@ from flask import Flask
 import os
 import logging
 
-app = Flask(__sk__)
+app = Flask(__Nouman__)
+
 
 # Log directory
 LOG_DIR = "/var/logs/myapp"
